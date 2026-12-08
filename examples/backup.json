@@ -1,0 +1,1 @@
+{"as_of":"2026-12-08T17:30:00Z","assets":[{"rpo_hours":24,"last_success":"2026-12-02T08:00:00Z","restore_test":{"at":"2026-12-01T08:00:00Z","passed":false}},{"rpo_hours":48,"last_success":"2026-12-08T08:00:00Z","restore_due_days":30,"restore_test":{"at":"2026-11-25T08:00:00Z","passed":true}}]}
